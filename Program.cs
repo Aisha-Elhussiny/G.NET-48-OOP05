@@ -49,6 +49,20 @@
             // A static class is a class that cannot be instantiated and can only contain static members (fields, methods, properties, etc.). You cannot create an object from a static class because it is designed to provide functionality that is not tied to any specific instance. All members of a static class are accessed directly through the class itself.
             #endregion
             #endregion
+            #region Q4 Extension Methods
+            #region a) What is an Extension Method?
+            // An extension method is a static method that allows you to add new functionality to existing types (classes, structs, interfaces) without modifying their source code or creating a new derived type. Extension methods are defined in static classes and use the "this" keyword in the first parameter to specify the type they extend.
+            #endregion
+            #region b) What keyword must be used in the first parameter of an extension method?
+            // The "this" keyword must be used in the first parameter of an extension method to indicate that the method is extending the specified type.
+            #endregion
+            #region c) Where must an extension method be declared?
+            // An extension method must be declared in a static class. The static class serves as a container for the extension methods, and it can contain multiple extension methods for different types.
+            #endregion
+            #region d) Can an extension method access private members of the class it extends?
+            // No, an extension method cannot access private members of the class it extends. Extension methods can only access public and protected members of the class, as they are defined outside the class and do not have access to its internal implementation details.
+            #endregion
+            #endregion
 
 
         }
