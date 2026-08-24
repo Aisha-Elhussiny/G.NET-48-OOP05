@@ -63,6 +63,20 @@
             // No, an extension method cannot access private members of the class it extends. Extension methods can only access public and protected members of the class, as they are defined outside the class and do not have access to its internal implementation details.
             #endregion
             #endregion
+            #region Q5 Partial Classes and Partial Methods
+            #region a) What is a Partial Class?
+            // A partial class is a class whose definition can be split across multiple files. This allows developers to organize code better, especially in large projects, by separating different aspects of the class into different files. All parts of a partial class must use the "partial" keyword and have the same access level and namespace.
+            #endregion
+            #region b) Why would a developer split one class into multiple files?
+            //  to improve code organization, maintainability, and readability. It allows different team members to work on separate parts of the class simultaneously without causing merge conflicts. Additionally, it can help separate auto-generated code from manually written code, making it easier to manage.
+            #endregion
+            #region c) What is a Partial Method?
+            // A partial method is a method that is declared in one part of a partial class and can be optionally implemented in another part of the same partial class.  Partial methods are typically used to provide hooks for extending functionality without requiring a full implementation.
+            #endregion
+            #region d) What happens if a declared partial method has no implementation?
+            // If a declared partial method has no implementation, the compiler removes its declaration and any calls to it during compilation. This means that there will be no performance overhead or runtime impact, as the method effectively does not exist in the compiled code.
+            #endregion
+            #endregion
 
 
         }
