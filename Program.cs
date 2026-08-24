@@ -35,6 +35,21 @@
             //A deep copy is safer when copying a shipment and changing the copied shipment’s address without changing the original shipment’s address.
             #endregion
             #endregion
+            #region Q3 Static Members
+            #region a) What is a static field, and how is it different from an instance field?
+            // A static field belongs to the class itself rather than any specific instance of the class. It is shared among all instances of the class, meaning that there is only one copy of the static field regardless of how many objects are created. In contrast, an instance field is unique to each object, and each instance has its own copy of the field.
+            #endregion
+            #region b) What is a static method? Can a static method directly access instance members?
+            // A static method is a method that belongs to the class itself rather than any specific instance of the class. It can be called without creating an instance of the class. A static method cannot directly access instance members (fields or methods) because it does not have a reference to any specific object. To access instance members, a static method would need to create an instance of the class or receive an instance as a parameter.
+            #endregion
+            #region c) What is a static constructor, and when is it executed?
+            // A static constructor is a special constructor that is used to initialize static members of a class. It is executed automatically by the runtime before any static members are accessed or any instances of the class are created. The static constructor is called only once, and it cannot take parameters or have access modifiers.
+            #endregion
+            #region d) What is a static class? Can you create an object from a static class?
+            // A static class is a class that cannot be instantiated and can only contain static members (fields, methods, properties, etc.). You cannot create an object from a static class because it is designed to provide functionality that is not tied to any specific instance. All members of a static class are accessed directly through the class itself.
+            #endregion
+            #endregion
+
 
         }
     }
