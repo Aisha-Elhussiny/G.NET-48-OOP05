@@ -421,12 +421,12 @@
 
                 deepCopy.Destination.City =
                     "Giza";
-            // Changing the deep copy's address does not affect  the original shipment's address.
+            // Changing the deep copy's address does not affect  the original shipment's address .
 
             Console.WriteLine();
 
                 Console.WriteLine(
-                    "Original Shipment Address: "
+                    "Original Shipment Address:  "
                     + standardShipment.Destination.City
                 );
 
