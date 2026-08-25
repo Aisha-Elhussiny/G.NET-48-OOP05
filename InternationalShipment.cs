@@ -6,9 +6,8 @@ namespace OOP05
 {
 
     public class InternationalShipment :
-        Shipment,
-        ITrackable,
-        IInsurable
+    Shipment,
+    IInsurable
     {
         private string destinationCountry;
         private decimal customsFee;
@@ -65,6 +64,7 @@ namespace OOP05
 
             DestinationCountry = destinationCountry;
             CustomsFee = customsFee;
+            TrackingStatus = "Delivered";
         }
 
         public override decimal EstimatedCost
@@ -91,12 +91,7 @@ namespace OOP05
         }
         //3mlna override.
 
-        public string GetTrackingStatus()
-        {
-            return "Shipment " + TrackingCode + " has been Delivered.";
-        }
-        //lazem astkhdmha 3shan heya fe interface ITrackable.
-
+   
         public decimal CalculateInsurance()
         {
             return EstimatedCost * 0.12m;

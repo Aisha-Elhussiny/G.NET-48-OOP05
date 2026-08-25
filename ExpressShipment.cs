@@ -6,7 +6,9 @@ namespace OOP05
 {
 
 
-    public class ExpressShipment : Shipment, ITrackable, IInsurable
+    public class ExpressShipment :
+     Shipment,
+     IInsurable
     {
         private decimal extraFee;
 
@@ -42,6 +44,7 @@ namespace OOP05
         {
             this.extraFee = 0;
             ExtraFee = extraFee;
+            TrackingStatus = "Out For Delivery";
         }
 
         public override decimal EstimatedCost
@@ -67,12 +70,7 @@ namespace OOP05
         }
         //nfs elklam ll print
 
-        public string GetTrackingStatus()
-        {
-            return "Shipment " + TrackingCode + " is Out for Delivery.";
-        }
-        //lazem astkhdmha 3shan heya fe interface ITrackable.
-
+  
         public decimal CalculateInsurance()
         {
             return EstimatedCost * 0.08m;
