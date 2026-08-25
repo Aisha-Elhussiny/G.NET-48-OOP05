@@ -6,7 +6,9 @@ namespace OOP05
 {
 
 
-    public class StandardShipment : Shipment, ITrackable, IInsurable
+    public class StandardShipment :
+    Shipment,
+    IInsurable
     {
         public StandardShipment(
             string trackingCode,
@@ -45,11 +47,7 @@ namespace OOP05
         }
         //3mlt override l print shipment 3shan heya m3molha abstract.
 
-        public string GetTrackingStatus()
-        {
-            return "Shipment " + TrackingCode + " is Ready.";
-        }
-        //lazem astkhdmha 3shan heya  fe interface ITrackable.
+   
 
         public decimal CalculateInsurance()
         {

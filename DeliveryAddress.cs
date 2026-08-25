@@ -4,8 +4,8 @@ using System.Text;
 
 namespace OOP05
 {
-
-    public struct DeliveryAddress
+    //hawlet DeliveryAddress mn struct l class 3shan ykon refernce type w a2dr astkhdm el shallow copy w a share nfs el address.
+    public class DeliveryAddress
     {
         public string City;
         public string Street;

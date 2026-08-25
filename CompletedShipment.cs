@@ -6,9 +6,8 @@ namespace OOP05
 {
 
     public sealed class CompletedShipment :
-        Shipment,
-        ITrackable,
-        IInsurable
+      Shipment,
+      IInsurable
     {
         public CompletedShipment(
             string trackingCode,
@@ -23,6 +22,7 @@ namespace OOP05
                   deliveryFee,
                   destination)
         {
+            TrackingStatus = "Delivered";
         }
 
         public override decimal EstimatedCost
